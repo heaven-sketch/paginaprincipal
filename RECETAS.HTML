@@ -1,0 +1,245 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+	<meta charset="UTF-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1.0">
+	<title>ESSENCE AURA | Recetas e Infusiones</title>
+	<link rel="stylesheet" href="../css/bootstrap/css/bootstrap.min.css">
+    <link rel="shortcut icon" type="image/x-icon" href="img/TE7.jpg">
+
+    <style>
+        :root {
+            --naranja:#f88f32;
+            --verde:#3f8c4b;
+            --beige:#fff8ec;
+            --texto:#2b2b2b;
+            --sombra:rgba(0,0,0,.15);
+        }
+
+        body {
+            margin: 0;
+            min-height: 100vh;
+            font-family: 'Segoe UI', sans-serif;
+            color: var(--texto);
+            background: linear-gradient(150deg, var(--beige), #fff0d6, #f5f2e8);
+            animation: fadeIn 1.2s ease;
+        }
+
+        @keyframes fadeIn {
+            from { opacity: 0; transform: translateY(10px); }
+            to { opacity: 1; transform: translateY(0); }
+        }
+
+        /* NAV */
+        nav {
+            background: var(--beige);
+            border-bottom: 4px solid var(--naranja);
+            box-shadow: 0 3px 10px var(--sombra);
+        }
+        nav ul {
+            list-style: none;
+            display: flex;
+            margin: 0;
+            padding: 10px 18px;
+        }
+        nav ul li { margin-right: 12px; position: relative; }
+        nav ul li a {
+            color: var(--verde);
+            text-decoration: none;
+            padding: 10px 15px;
+            font-weight: 600;
+            transition: all .3s ease;
+            border-radius: 10px;
+        }
+        nav ul li a:hover {
+            background: var(--naranja);
+            color: white;
+        }
+
+        /* TÍTULO */
+        .hero-title {
+            text-align: center;
+            background: linear-gradient(90deg, var(--verde), var(--naranja));
+            color: white;
+            padding: 18px;
+            margin: 25px auto;
+            border-radius: 20px;
+            width: min(900px, 92%);
+            box-shadow: 0 8px 25px var(--sombra);
+            animation: fadeIn 1.4s ease;
+        }
+
+        /* SECCIONES */
+        .section {
+            width: min(1000px,95%);
+            margin: 25px auto;
+            background: var(--beige);
+            border-radius: 18px;
+            box-shadow: 0 8px 20px rgba(0,0,0,.08);
+            padding: 24px;
+            animation: fadeIn 1.2s ease;
+        }
+        .section h3 {
+            color: var(--verde);
+            font-weight: 700;
+            margin-bottom: 14px;
+        }
+
+        /* CARDS DE RECETAS */
+        .card-receta {
+            background: #fffef9;
+            border-radius: 16px;
+            box-shadow: 0 6px 15px rgba(0,0,0,.08);
+            overflow: hidden;
+            transition: transform .3s ease, box-shadow .3s ease;
+        }
+        .card-receta:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 10px 25px rgba(0,0,0,.12);
+        }
+        .card-receta img {
+            width: 100%;
+            height: 220px;
+            object-fit: cover;
+        }
+        .card-receta .card-body {
+            padding: 15px;
+        }
+        .card-receta h5 {
+            color: var(--verde);
+            font-weight: 700;
+        }
+        .precio {
+            color: var(--naranja);
+            font-weight: bold;
+            font-size: 1.1rem;
+        }
+
+        /* PIE */
+        footer {
+            background: var(--beige);
+            text-align: center;
+            padding: 14px;
+            font-size: 14px;
+            border-top: 3px solid var(--naranja);
+            margin-top: 30px;
+        }
+    </style>
+</head>
+
+<body>
+
+<!-- NAV -->
+<nav>
+    <ul>
+        <li><a href="PAGINAPRINCIPAL.HTML">Inicio</a></li>
+        <li><a href="NOSOTROS.HTML">Nosotros</a></li>
+        <li><a href="RECETAS.HTML" style="background:var(--naranja);color:white;">Recetas</a></li>
+        <li><a href="PIDEAHORA1.HTML">Pide ahora</a></li>
+    </ul>
+</nav>
+
+<!-- TÍTULO PRINCIPAL -->
+<h2 class="hero-title">Recetas e Infusiones <br><small style="font-size:1rem;">Descubre combinaciones naturales de sabor y bienestar</small></h2>
+
+<!-- SECCIÓN: INTRODUCCIÓN -->
+<div class="section">
+    <h3>Inspiración natural</h3>
+    <p>
+        En <b>ESSENCE AURA</b> creemos en el poder de las plantas medicinales y su fusión con el arte de las infusiones.  
+        Aquí encontrarás recetas únicas basadas en nuestras mezclas <i>Mates Medicinales Instantáneos</i>, con beneficios
+        que van desde la relajación hasta el fortalecimiento del sistema inmunológico.
+    </p>
+</div>
+
+<!-- SECCIÓN: RECETAS DESTACADAS -->
+<div class="section">
+    <h3>Nuestras combinaciones más queridas</h3>
+    <div class="row g-4">
+        <!-- Receta 1 -->
+        <div class="col-md-6 col-lg-4">
+            <div class="card-receta">
+                <img src="../imagenes/TE3.jpg" alt="Té Negro Energizante">
+                <div class="card-body">
+                    <h5>Té Negro Energizante</h5>
+                    <p>Perfecto para las mañanas. Añade una rodaja de limón y una cucharadita de miel para comenzar el día con fuerza.</p>
+                    <p><span class="precio">Bs. 18 / 25</span></p>
+                </div>
+            </div>
+        </div>
+        <!-- Receta 2 -->
+        <div class="col-md-6 col-lg-4">
+            <div class="card-receta">
+                <img src="../imagenes/TE2.jpg" alt="Mate de Manzanilla Relajante">
+                <div class="card-body">
+                    <h5>Mate de Manzanilla Relajante</h5>
+                    <p>Ideal para la noche. Añade hojas de menta y unas gotas de limón para aliviar el estrés y mejorar la digestión.</p>
+                    <p><span class="precio">Bs. 15 / 22</span></p>
+                </div>
+            </div>
+        </div>
+        <!-- Receta 3 -->
+        <div class="col-md-6 col-lg-4">
+            <div class="card-receta">
+                <img src="../imagenes/TE5.jpg" alt="Té de Coca Andino">
+                <div class="card-body">
+                    <h5>Té de Coca Andino</h5>
+                    <p>Tradicional y revitalizante. Puedes combinarlo con cedrón o miel de abeja. Ideal para la altura.</p>
+                    <p><span class="precio">Bs. 22 / 30</span></p>
+                </div>
+            </div>
+        </div>
+        <!-- Receta 4 -->
+        <div class="col-md-6 col-lg-4">
+            <div class="card-receta">
+                <img src="../imagenes/TE8.avif" alt="Mix Andino Coca + Menta">
+                <div class="card-body">
+                    <h5>Mix Andino (Coca + Menta)</h5>
+                    <p>Fresco y energizante. Añade un toque de limón o jengibre para un efecto revitalizante natural.</p>
+                    <p><span class="precio">Bs. 20 / 28</span></p>
+                </div>
+            </div>
+        </div>
+        <!-- Receta 5 -->
+        <div class="col-md-6 col-lg-4">
+            <div class="card-receta">
+                <img src="../imagenes/TE13.webp" alt="Infusión Digestiva">
+                <div class="card-body">
+                    <h5>Infusión Digestiva (Manzanilla + Muña)</h5>
+                    <p>Perfecta después de comer. Suaviza el estómago y mejora la digestión con aroma natural.</p>
+                    <p><span class="precio">Bs. 18 / 25</span></p>
+                </div>
+            </div>
+        </div>
+        <!-- Receta 6 -->
+        <div class="col-md-6 col-lg-4">
+            <div class="card-receta">
+                <img src="../imagenes/TE6.jpg" alt="Té Frío de Hierbas">
+                <div class="card-body">
+                    <h5>Té Frío Refrescante</h5>
+                    <p>Prepara tu té verde con hielo, limón y menta. Perfecto para días calurosos y saludables.</p>
+                    <p><span class="precio">Bs. 17 / 24</span></p>
+                </div>
+            </div>
+        </div>
+    </div>
+</div>
+
+<!-- SECCIÓN FINAL: CONSEJOS -->
+<div class="section">
+    <h3>Consejos de preparación</h3>
+    <ul>
+        <li>Usa agua entre 80°C y 90°C para preservar el sabor y los nutrientes.</li>
+        <li>Deja reposar entre 3 y 5 minutos según el tipo de infusión.</li>
+        <li>Endulza con miel o stevia para mantener un perfil natural y saludable.</li>
+        <li>Guarda tus infusiones en un lugar fresco y seco, lejos de la luz solar directa.</li>
+    </ul>
+</div>
+
+<footer>
+    © 2025 ESSENCE AURA • Mates Medicinales Instantáneos — Tradición, bienestar y sabor natural.
+</footer>
+
+<script src="../css/bootstrap/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

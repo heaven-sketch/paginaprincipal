@@ -1,0 +1,91 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>ESSENCE AURA | Nosotros</title>
+<link rel="stylesheet" href="../css/bootstrap/css/bootstrap.min.css">
+<link rel="stylesheet" href="https://unpkg.com/aos@2.3.1/dist/aos.css">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+<style>
+:root{
+ --naranja:#f88f32;--verde:#3f8c4b;--beige:#fff8ec;--texto:#2b2b2b;--sombra:rgba(0,0,0,.15);
+}
+body{background:linear-gradient(160deg,var(--beige),#fff0d6,#f5f2e8);font-family:'Segoe UI',sans-serif;color:var(--texto);}
+nav{background:var(--beige);border-bottom:4px solid var(--naranja);box-shadow:0 3px 10px var(--sombra);}
+nav ul{list-style:none;display:flex;justify-content:center;padding:10px;}
+nav ul li a{color:var(--verde);text-decoration:none;padding:10px 15px;font-weight:600;border-radius:10px;transition:.3s;}
+nav ul li a:hover{background:var(--naranja);color:#fff;}
+.hero{background:linear-gradient(90deg,var(--verde),var(--naranja));color:#fff;text-align:center;padding:30px;margin:25px auto;border-radius:20px;width:min(900px,95%);}
+.section{width:min(1000px,95%);margin:30px auto;background:var(--beige);border-radius:18px;padding:24px;box-shadow:0 8px 20px rgba(0,0,0,.08);}
+.img-marco{height:500px;object-fit:cover;border-radius:12px;transition:transform .4s;}
+.img-marco:hover{transform:scale(1.05);}
+.btn-enviar{background:var(--naranja);color:#fff;border:none;border-radius:30px;padding:10px 20px;font-weight:600;transition:.3s;}
+.btn-enviar:hover{background:var(--verde);}
+.social-icons a{color:var(--verde);margin:0 8px;font-size:1.6rem;transition:.3s;}
+.social-icons a:hover{color:var(--naranja);transform:scale(1.2);}
+footer{background:var(--beige);text-align:center;padding:14px;border-top:3px solid var(--naranja);}
+</style>
+</head>
+
+<body>
+<nav>
+<ul>
+<li><a href="PAGINAPRINCIPAL.HTML">Inicio</a></li>
+<li><a href="NOSOTROS.HTML" style="background:var(--naranja);color:#fff;">Nosotros</a></li>
+<li><a href="RECETAS.HTML">Recetas</a></li>
+<li><a href="PIDEAHORA1.HTML">Pide ahora</a></li>
+</ul>
+</nav>
+
+<div class="hero" data-aos="zoom-in">
+<h2>Sobre Nosotros</h2>
+<p>En ESSENCE AURA unimos tradición, naturaleza y bienestar en cada taza 🍵</p>
+</div>
+
+<div class="section text-center" data-aos="fade-up">
+<h3>Nuestra Historia</h3>
+<p>Somos una empresa boliviana dedicada a la elaboración de mates e infusiones naturales.  
+Cada mezcla combina conocimiento ancestral con técnicas modernas para cuidar tu salud y ofrecerte aromas únicos.</p>
+</div>
+
+<div class="section text-center" data-aos="zoom-in">
+<h3>Galería Natural</h3>
+<div id="carouselNosotros" class="carousel slide" data-bs-ride="carousel" style="max-width:800px;margin:auto;">
+  <div class="carousel-inner rounded-4 shadow">
+    <div class="carousel-item active"><img src="../imagenes/TE9.webp" class="d-block w-100 img-marco" alt=""></div>
+    <div class="carousel-item"><img src="../imagenes/TE12.jpeg" class="d-block w-100 img-marco" alt=""></div>
+    <div class="carousel-item"><img src="../imagenes/TE10.jpeg" class="d-block w-100 img-marco" alt=""></div>
+    <div class="carousel-item"><img src="../imagenes/TE5.jpg" class="d-block w-100 img-marco" alt=""></div>
+  </div>
+</div>
+</div>
+
+<div class="section" data-aos="fade-up">
+<h3>Contáctanos</h3>
+<form>
+<input class="form-control mb-2" type="text" placeholder="Nombre completo">
+<input class="form-control mb-2" type="email" placeholder="Correo electrónico">
+<textarea class="form-control mb-2" rows="3" placeholder="Tu mensaje"></textarea>
+<button class="btn-enviar w-100">Enviar</button>
+</form>
+</div>
+
+<div class="section text-center" data-aos="fade-up">
+<h3>Redes Sociales</h3>
+<p>Síguenos y descubre nuevos sabores, recetas y promociones:</p>
+<div class="social-icons">
+<a href="#"><i class="fab fa-facebook"></i></a>
+<a href="#"><i class="fab fa-instagram"></i></a>
+<a href="#"><i class="fab fa-tiktok"></i></a>
+<a href="mailto:essenceaura@infusiones.bo"><i class="fa fa-envelope"></i></a>
+</div>
+</div>
+
+<footer>© 2025 ESSENCE AURA • Naturaleza, bienestar y tradición</footer>
+
+<script src="../css/bootstrap/js/bootstrap.bundle.min.js"></script>
+<script src="https://unpkg.com/aos@2.3.1/dist/aos.js"></script>
+<script>AOS.init({duration:1000,once:true});</script>
+</body>
+</html>
